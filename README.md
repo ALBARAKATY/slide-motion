@@ -56,6 +56,8 @@ How to build it:
 3. Give each shape the same name on both slides, starting with `!!`. Use **Home**, **Select**, **Selection Pane**.
 4. Give the copy the **Morph** transition, 0.9 seconds.
 
+To rename a stop, use **Home**, **Replace**, **Replace All**. The name changes on every slide.
+
 ## How to use a verb
 
 1. Play the file and find the verb that says your idea.
